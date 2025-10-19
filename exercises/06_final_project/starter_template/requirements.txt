@@ -1,0 +1,21 @@
+# ZKML Final Project Requirements
+
+# Core dependencies
+numpy>=1.24.0
+torch>=2.0.0
+
+# ZK Libraries (choose what you need)
+# ezkl>=7.0.0
+# py_ecc>=6.0.0
+# galois>=0.3.0
+
+# ML utilities
+scikit-learn>=1.3.0
+
+# Testing
+pytest>=7.4.0
+
+# Optional: For ONNX export
+# onnx>=1.14.0
+# onnxruntime>=1.15.0
+

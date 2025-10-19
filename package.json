@@ -1,0 +1,19 @@
+{
+  "name": "zkml-course",
+  "version": "1.0.0",
+  "description": "Zero-Knowledge Machine Learning Course",
+  "scripts": {
+    "test": "mocha",
+    "setup": "npm install && pip install -r requirements.txt"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "snarkjs": "^0.7.0"
+  },
+  "devDependencies": {
+    "circom": "^2.1.6",
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10"
+  }
+}
+

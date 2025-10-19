@@ -1,0 +1,24 @@
+# ZKML Course Dependencies
+
+# Core Python packages
+numpy>=1.24.0
+torch>=2.0.0
+matplotlib>=3.7.0
+
+# Cryptography and ZK
+py_ecc>=6.0.0
+galois>=0.3.0
+
+# ML utilities
+scikit-learn>=1.3.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Testing
+pytest>=7.4.0
+pytest-timeout>=2.1.0
+
+# Utilities
+tqdm>=4.65.0
+colorama>=0.4.6
+
